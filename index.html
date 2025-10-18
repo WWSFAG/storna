@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Łukasz Nodzak - Twój Agent Ubezpieczeniowy PZU</title>
+    <meta name="description" content="Skontaktuj się z Łukaszem Nodzakiem, agentem PZU. Oferuję pełen zakres ubezpieczeń na życie, majątkowych, komunikacyjnych i dla firm. Zapewniam profesjonalne doradztwo.">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#hero" class="logo">Łukasz Nodzak <span>Agent PZU</span></a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#o-mnie">O mnie</a></li>
+                    <li><a href="#oferta">Oferta</a></li>
+                    <li><a href="#dlaczego-warto">Dlaczego warto?</a></li>
+                    <li><a href="#opinie">Opinie</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Otwórz menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="fade-in">Twoje Bezpieczeństwo - Moja Misja</h1>
+                <p class="fade-in">Nazywam się Łukasz Nodzak i jestem Twoim zaufanym agentem PZU. <br>Znajdźmy razem najlepszą ochronę dla Ciebie i Twojej rodziny.</p>
+                <a href="#kontakt" class="przycisk-glowny fade-in">Poproś o wycenę</a>
+            </div>
+        </section>
+
+        <section id="o-mnie" class="section-bg">
+            <div class="container o-mnie-container">
+                <div class="o-mnie-img fade-in">
+                    
+                    <img src="https://via.placeholder.com/400x450.png?text=Łukasz+Nodzak" alt="Zdjęcie agenta PZU Łukasza Nodzaka">
+                </div>
+                <div class="o-mnie-text fade-in">
+                    <h2>Kim jestem?</h2>
+                    <h3>Łukasz Nodzak - Agent Wyłączny PZU</h3>
+                    <p>Z rynkiem ubezpieczeń jestem związany od ponad [X] lat. Moim priorytetem jest zrozumienie Twoich potrzeb i dostarczenie "szytej na miarę" polisy, która realnie chroni to, co dla Ciebie najważniejsze.</p>
+                    <p>Nie sprzedaję polis – oferuję spokój ducha. W gąszczu skomplikowanych warunków (OWU) jestem Twoim przewodnikiem. W razie szkody, możesz na mnie liczyć – pomogę Ci przejść przez cały proces likwidacji.</p>
+                    <ul class="lista-korzysci">
+                        <li><i class="fas fa-check-circle"></i> Indywidualne podejście do każdego klienta</li>
+                        <li><i class="fas fa-check-circle"></i> Pełne wsparcie na etapie wyboru i likwidacji szkody</li>
+                        <li><i class="fas fa-check-circle"></i> Elastyczne godziny kontaktu</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="oferta">
+            <div class="container">
+                <h2 class="text-center">Moja Oferta</h2>
+                <p class="text-center section-subheader">Kompleksowa ochrona w każdym aspekcie życia.</p>
+                
+                <div class="tabs-container fade-in">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" data-tab="dla-ciebie">Dla Ciebie i Rodziny</button>
+                        <button class="tab-btn" data-tab="dla-firmy">Dla Twojej Firmy</button>
+                    </div>
+                    
+                    <div class="tab-content">
+                        <div class="tab-panel active" id="dla-ciebie">
+                            <div class="oferta-grid">
+                                <div class="karta-oferty">
+                                    <i class="fas fa-car-crash"></i>
+                                    <h3>Ubezpieczenia Komunikacyjne</h3>
+                                    <p>Obowiązkowe OC, Autocasco (AC), NNW, Assistance. Pełna ochrona Twojego pojazdu w najlepszej cenie.</p>
+                                </div>
+                                <div class="karta-oferty">
+                                    <i class="fas fa-home"></i>
+                                    <h3>Dom i Mieszkanie</h3>
+                                    <p>Zabezpiecz swoje cztery kąty od pożaru, kradzieży, zalania i innych zdarzeń losowych.</p>
+                                </div>
+                                <div class="karta-oferty">
+                                    <i class="fas fa-heartbeat"></i>
+                                    <h3>Życie i Zdrowie</h3>
+                                    <p>Zapewnij bezpieczeństwo finansowe bliskim na wypadek Twojej śmierci lub poważnej choroby.</p>
+                                </div>
+                                <div class="karta-oferty">
+                                    <i class="fas fa-plane-departure"></i>
+                                    <h3>Podróże</h3>
+                                    <p>Spokojny urlop z gwarancją pokrycia kosztów leczenia, NNW i ubezpieczeniem bagażu.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-panel" id="dla-firmy">
+                            <div class="oferta-grid">
+                                <div class="karta-oferty">
+                                    <i class="fas fa-building"></i>
+                                    <h3>Mienie Firmowe</h3>
+                                    <p>Ochrona budynków, maszyn, sprzętu i towarów obrotowych od ognia, kradzieży i innych ryzyk.</p>
+                                </div>
+                                <div class="karta-oferty">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <h3>OC Działalności</h3>
+                                    <p>Niezbędne zabezpieczenie przed roszczeniami osób trzecich za szkody wyrządzone w związku z prowadzoną firmą.</p>
+                                </div>
+                                <div class="karta-oferty">
+                                    <i class="fas fa-users-cog"></i>
+                                    <h3>Ubezpieczenia Grupowe</h3>
+                                    <p>Atrakcyjny pakiet na życie i zdrowie dla Twoich pracowników – kluczowy element benefitów.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="opinie" class="section-bg">
+            <div class="container">
+                <h2 class="text-center">Zaufali mi Klienci</h2>
+                
+                <div class="slider-container fade-in">
+                    <div class="slider-viewport">
+                        <div class="slider-track">
+                            <article class="slide">
+                                <p class="opinia-text">"Pan Łukasz to profesjonalista w każdym calu. Wyjaśnił mi wszystko krok po kroku i dobrał polisę idealnie do moich potrzeb. Polecam!"</p>
+                                <footer class="opinia-autor">- Anna K., Warszawa</footer>
+                            </article>
+                            <article class="slide">
+                                <p class="opinia-text">"Szybki kontakt i realna pomoc przy szkodzie parkingowej. Wszystko załatwione błyskawicznie. Pełen profesjonalizm."</p>
+                                <footer class="opinia-autor">- Tomasz B., Piaseczno</footer>
+                            </article>
+                            <article class="slide">
+                                <p class="opinia-text">"Ubezpieczam u Pana Łukasza całą swoją firmę. Zawsze mogę liczyć na fachowe doradztwo i konkurencyjne stawki. Najlepszy agent, z jakim miałem do czynienia."</p>
+                                <footer class="opinia-autor">- Jan P., Właściciel firmy transportowej</footer>
+                            </article>
+                        </div>
+                    </div>
+                    <button class="slider-btn prev" aria-label="Poprzednia opinia"><i class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn next" aria-label="Następna opinia"><i class="fas fa-chevron-right"></i></button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="kontakt">
+            <div class="container kontakt-grid">
+                <div class="kontakt-formularz fade-in">
+                    <h2>Porozmawiajmy o Twojej polisie</h2>
+                    <p>Wypełnij formularz, a ja skontaktuję się z Tobą, aby bezpłatnie przeanalizować Twoje potrzeby i przygotować ofertę.</p>
+                    
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (opcjonalnie)</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Jakiego ubezpieczenia szukasz?</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <div class="form-group zgoda">
+                            <input type="checkbox" id="zgoda" name="zgoda" required>
+                            <label for="zgoda">Wyrażam zgodę na przetwarzanie moich danych osobowych...</label>
+                        </div>
+                        <button type="submit" class="przycisk-glowny">Wyślij prośbę o kontakt</button>
+                        <div id="form-status"></div>
+                    </form>
+                </div>
+                
+                <div class="kontakt-dane fade-in">
+                    <h2>Dane kontaktowe</h2>
+                    <p>Możesz również skontaktować się ze mną bezpośrednio lub odwiedzić moje biuro.</p>
+                    
+                    <ul class="dane-lista">
+                        <li>
+                            <i class="fas fa-user-tie"></i>
+                            <div>
+                                <strong>Agent PZU</strong>
+                                <span>Łukasz Nodzak</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Adres biura</strong>
+                                <span>ul. Przykładowa 12, 00-001 Warszawa</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <strong>Telefon</strong>
+                                <a href="tel:+48123456789">+48 123 456 789</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="mailto:lukasz.nodzak@agent.pzu.pl">lukasz.nodzak@agent.pzu.pl</a>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="mapa-placeholder">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2443.77123983383!2d21.01222861579663!3d52.22967566430343!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc669a869f61%3A0x7d498141f40e0c0!2sPalace%20of%20Culture%20and%20Science!5e0!3m2!1sen!2spl!4v1678886566806!5m2!1sen!2spl" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <h3>Łukasz Nodzak - Agent PZU</h3>
+                <p>Twoje bezpieczeństwo i spokój to mój priorytet. Zapraszam do kontaktu.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Szybkie Linki</h3>
+                <ul>
+                    <li><a href="#o-mnie">O mnie</a></li>
+                    <li><a href="#oferta">Oferta</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                    <li><a href="#">Polityka Prywatności</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Znajdź mnie</h3>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year"></span> Łukasz Nodzak - Agent Ubezpieczeniowy PZU. Wszelkie prawa zastrzeżone.</p>
+        </div>
+    </footer>
+    
+    <a href="#hero" class="scroll-to-top" id="scrollToTopButton" aria-label="Wróć na górę strony">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+</body>
+</html>
